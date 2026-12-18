@@ -1,4 +1,4 @@
-print("Day07 Coding")
+print("Day06 Coding (Part C")
 
 print("-"*50)
 
